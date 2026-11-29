@@ -1,0 +1,7 @@
+FROM python:3.12-slim
+WORKDIR /app
+COPY packages/engine /app/packages/engine
+COPY services/api /app/services/api
+RUN pip install --no-cache-dir ./packages/engine ./services/api
+EXPOSE 8000
+CMD ["uvicorn", "wefluence_api.main:app", "--host", "0.0.0.0", "--port", "8000"]

@@ -1,0 +1,9 @@
+line-length = 110
+target-version = "py311"
+
+[lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "RUF"]
+ignore = ["RUF001", "RUF002", "RUF003", "UP042"]  # German umlauts and typographic dashes are intentional
+
+[lint.isort]
+known-first-party = ["wefluence_engine", "wefluence_api"]

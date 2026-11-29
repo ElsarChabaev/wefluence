@@ -1,0 +1,18 @@
+services:
+  api:
+    build:
+      context: .
+      dockerfile: infra/Dockerfile.api
+    ports: ["8000:8000"]
+    depends_on: [db]
+    environment:
+      DATABASE_URL: postgresql://wefluence:wefluence@db:5432/wefluence
+  db:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_USER: wefluence
+      POSTGRES_PASSWORD: wefluence   # local development only
+      POSTGRES_DB: wefluence
+    ports: ["5432:5432"]
+    volumes:
+      - ./infra/db/schema.sql:/docker-entrypoint-initdb.d/001_schema.sql:ro

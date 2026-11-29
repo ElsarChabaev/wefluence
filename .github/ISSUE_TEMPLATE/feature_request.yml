@@ -1,0 +1,14 @@
+name: Feature request
+description: Propose an improvement or a new use case
+labels: [enhancement]
+body:
+  - type: input
+    id: uc
+    attributes: { label: Related use case, description: "e.g. UC 5.22 (see docs/requirements.md)" }
+  - type: textarea
+    id: problem
+    attributes: { label: Problem, description: Who is affected and why does it matter? }
+    validations: { required: true }
+  - type: textarea
+    id: proposal
+    attributes: { label: Proposed solution }

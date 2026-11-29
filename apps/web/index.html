@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>wefluence – Power to the Creators</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../design/tokens.css">
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: var(--wf-font); color: var(--wf-text); background: var(--wf-white); line-height: 1.55; }
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+    header { display: flex; justify-content: space-between; align-items: center; padding: 24px 0; }
+    .logo { font-weight: 800; font-size: 22px; color: var(--wf-ink); letter-spacing: -0.02em; }
+    .logo span { color: var(--wf-accent); }
+    nav a { color: var(--wf-text); text-decoration: none; margin-left: 20px; font-weight: 500; }
+    nav a:hover { color: var(--wf-accent); }
+    .hero { padding: 72px 0 56px; }
+    .hero h1 { font-size: clamp(36px, 6vw, 64px); line-height: 1.05; color: var(--wf-ink); margin: 0 0 20px; letter-spacing: -0.03em; }
+    .hero h1 em { font-style: normal; color: var(--wf-accent); }
+    .hero p { font-size: 19px; max-width: 640px; }
+    .cta { display: inline-block; margin-top: 16px; padding: 14px 22px; border-radius: var(--wf-radius-md); background: var(--wf-ink); color: #fff; text-decoration: none; font-weight: 600; }
+    .cta:hover { background: var(--wf-accent); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; padding: 24px 0 72px; }
+    .card { background: var(--wf-surface); border: 1px solid var(--wf-line); border-radius: var(--wf-radius-lg); padding: 28px; }
+    .card h3 { color: var(--wf-ink); margin: 0 0 10px; }
+    .card ul { padding-left: 18px; margin: 0; }
+    .dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: var(--wf-accent); margin-right: 8px; }
+    footer { border-top: 1px solid var(--wf-line); padding: 28px 0; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">wefluence<span>.</span></div>
+      <nav><a href="#creator">Creator</a><a href="#brands">Marken</a><a href="https://github.com/ElsarChabaev/wefluence">GitHub</a></nav>
+    </header>
+
+    <section class="hero">
+      <h1>Power to the <em>Creators.</em></h1>
+      <p>Die Infrastruktur für eine selbstbestimmte, integre und werteorientierte Influencer-Wirtschaft.
+         Matching nach Passung – nicht nach Reichweite.</p>
+      <a class="cta" href="https://github.com/ElsarChabaev/wefluence">Open Source auf GitHub</a>
+    </section>
+
+    <section class="grid">
+      <div class="card" id="creator">
+        <h3><span class="dot"></span>Creator-Dashboard</h3>
+        <ul>
+          <li>Laufend Kooperationen, die zu deinen Werten passen</li>
+          <li>Volle Kontrolle über jede Kooperation</li>
+          <li>Transparente Einnahmen &amp; Auszahlungen</li>
+          <li>Tiefe Insights zu Identität, Content &amp; Community</li>
+        </ul>
+      </div>
+      <div class="card" id="brands">
+        <h3><span class="dot"></span>Brand-Dashboard</h3>
+        <ul>
+          <li>Kampagnenbaukasten mit semantischem Matching</li>
+          <li>Automatisierte Ausspielung an passende Creator</li>
+          <li>Freigabe-Workflow, Treuhand &amp; Auszahlung</li>
+          <li>Analysen zu Wirkung, Zielgruppe &amp; Brand-Fit</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3><span class="dot"></span>Frei im Zugang, fair im Erfolg</h3>
+        <ul>
+          <li>Kostenlos für Creator und Unternehmen</li>
+          <li>Erfolgsprovision nur bei realisierter Kooperation</li>
+          <li>Optional: Pro mit Predictive Analytics</li>
+        </ul>
+      </div>
+    </section>
+
+    <footer>© wefluence contributors · Apache-2.0 · Statischer Marken-Prototyp – die Dashboards entstehen in <code>apps/web</code>.</footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,26 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "wefluence-api"
+version = "0.1.0"
+description = "HTTP API for the wefluence creator/brand collaboration platform."
+license = "Apache-2.0"
+requires-python = ">=3.11"
+dependencies = [
+  "wefluence-engine",
+  "fastapi>=0.110",
+  "pydantic>=2.6",
+  "uvicorn[standard]>=0.29",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "httpx>=0.27", "ruff>=0.5"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/wefluence_api"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "../../packages/engine/src"]

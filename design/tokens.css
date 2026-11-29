@@ -1,0 +1,13 @@
+/* wefluence design tokens – generated from design/tokens.json */
+:root {
+  --wf-white: #FFFFFF;
+  --wf-surface: #F9FAFB;
+  --wf-ink: #111111;
+  --wf-text: #2D2D2D;
+  --wf-line: #D4D6D9;
+  --wf-accent: #865DFF;
+  --wf-font: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --wf-radius-sm: 8px;
+  --wf-radius-md: 14px;
+  --wf-radius-lg: 24px;
+}

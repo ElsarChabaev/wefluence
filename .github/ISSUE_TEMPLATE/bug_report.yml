@@ -1,0 +1,14 @@
+name: Bug report
+description: Something does not work as expected
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes: { label: What happened?, description: Steps to reproduce, expected vs. actual behaviour }
+    validations: { required: true }
+  - type: input
+    id: version
+    attributes: { label: Version / commit }
+  - type: textarea
+    id: logs
+    attributes: { label: Logs or traceback, render: shell }
