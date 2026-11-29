@@ -48,36 +48,28 @@ creators who genuinely fit.
 | **Responsibility** | Ethical use of data and influence; protection of minors and vulnerable audiences. |
 | **Transparency** | Clear process states, clear fees, explainable matches. |
 
-## Three perspectives, one platform
+## One infrastructure, two dashboards
 
 **Creator dashboard** – the single workplace a creator needs: continuous,
 fitting offers; full lifecycle control (offer → contract → content → payout);
-transparent earnings; deep insights into identity, content and community; a
-personal growth navigator.
+transparent earnings; deep insights into identity, content and community.
 
 **Brand dashboard** – the control centre for influencer marketing: brand
 identity and products as semantic profiles, a modular campaign builder,
 automated distribution to the best-fitting creators, transparent budget and
 performance, analysis of resonance and brand fit.
 
-**Market** – more credible recommendations, less spam, a clearer separation
-of authentic content and advertising, protection against fake engagement and
-bad matches, shared standards for trust and quality.
+**Market** – recommendations that grow out of genuine fit between product,
+creator and community; quality before frequency; trust as the central
+currency of the system.
 
-## Business model – free in access, fair in success
+## Business model – open access, shared value creation
 
-| | **Free** | **Pro** |
-|---|---|---|
-| Price | free + success fee | subscription + success fee |
-| Identity analysis & profiling | ✅ | ✅ deep identity insights |
-| AI matching | unlimited | unlimited + priority visibility |
-| Cooperations | unlimited | unlimited |
-| Process management | full | full + automation |
-| Dashboards / insights | standard / basic | premium / predictive analytics & forecasting |
-
-Free and Pro apply equally to creators and brands. The platform earns only
-when a cooperation is actually realised (success fee), which aligns its
-incentives with those of its users. The fee rate is a configuration value
+Access to the platform is completely open and free of entry barriers for
+creators and companies. The platform earns only through a success-based share
+of cooperations that are actually realised, which aligns its incentives with
+those of its users. An optional professional level offers deeper analyses and
+additional management and automation features on the same infrastructure. The fee rate is a configuration value
 (`FeePolicy.commission_bps`).
 
 ## What wefluence is not (scope boundaries)

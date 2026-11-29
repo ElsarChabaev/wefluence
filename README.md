@@ -2,7 +2,7 @@
 
 # wefluence
 
-**Power to the creators.**
+**Infrastructure for a self-determined creator economy.**
 
 Open-source infrastructure for a self-determined, value-based creator economy –
 built around a universal **semantic matching engine** that models identity
@@ -21,15 +21,15 @@ geometrically and measures *fit*, not just reach.
 
 ## Why wefluence?
 
-Influencer marketing grew ~19× in under ten years (≈ 1.7 bn USD in 2016 →
-≈ 32.6 bn USD in 2025), yet the market still runs without shared
+Global influencer marketing grew from ≈ 1.7 bn USD (2016) to more than
+32 bn USD (2025), yet the market still runs without shared
 infrastructure, standards or trust:
 
 | | Today | With wefluence |
 |---|---|---|
 | **Creators** | No reliable access to fitting brands, little control over deals, agencies take large cuts, pressure to promote products that contradict their values. | A free workspace that continuously surfaces offers that *fit who they are*. Full control over every cooperation. |
-| **Brands** | Manual search, KPI-driven "blind matching", wasted budget, reputational risk from misaligned partners. | Campaign builder + semantic matching + transparent end-to-end process with escrowed payments and monitoring. |
-| **Market** | Ad fatigue, UGC spam, eroding trust in recommendations. | A recommendation culture built on genuine alignment between product, creator and community. |
+| **Brands** | Manual search, decisions based on isolated metrics, wasted budget, reputational risk from misaligned partners. | Campaign builder + semantic matching + transparent end-to-end process with escrowed payments and monitoring. |
+| **Market** | Fragmented island solutions, short-term transactional logic, eroding trust in recommendations. | A recommendation culture built on genuine alignment between product, creator and community. |
 
 ## What makes the engine different
 

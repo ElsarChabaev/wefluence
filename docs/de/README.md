@@ -1,11 +1,11 @@
 # wefluence – Überblick auf Deutsch
 
-**Power to the Creators.** wefluence ist eine Open-Source-Infrastruktur für
+wefluence ist eine Open-Source-Infrastruktur für
 eine selbstbestimmte, integre und werteorientierte Influencer-Wirtschaft.
 
 ## Worum geht es?
 
-Der Influencer-Markt ist in unter zehn Jahren um das ~19-Fache gewachsen,
+Der globale Influencer-Markt ist von rund 1,7 Mrd. USD (2016) auf über 32 Mrd. USD (2025) gewachsen,
 operiert aber bis heute ohne gemeinsame Infrastruktur, Standards und
 Vertrauen. Creator – gerade kleinere – finden kaum passende Marken und geraten
 unter Druck, Produkte zu bewerben, die nicht zu ihren Werten passen.
@@ -19,7 +19,7 @@ eigenes Dashboard bereit:
 * **Creator-Dashboard** – der zentrale Arbeitsplatz für selbstbestimmte
   Karrieren: laufend passende Angebote, volle Kontrolle über jede Kooperation,
   transparente Einnahmen, tiefe Einblicke in Identität, Content und Community.
-* **Brand-Dashboard** – die Steuerzentrale für Influencer-Marketing:
+* **Unternehmens-Dashboard** – die Steuerzentrale für Influencer-Marketing:
   Kampagnenbaukasten, automatisierte Ausspielung an die passendsten Creator,
   Transparenz über Budget, Performance und Markenwirkung.
 
@@ -43,10 +43,10 @@ eine einzige Änderung am Kern umgesetzt.
 
 ## Geschäftsmodell
 
-Frei im Zugang, fair im Erfolg: Die Plattform ist für Creator und Unternehmen
+Offener Zugang, gemeinsame Wertschöpfung: Die Plattform ist für Creator und Unternehmen
 kostenlos. Erst wenn eine Kooperation erfolgreich zustande kommt, fällt eine
-Erfolgsprovision an. Optional gibt es eine Pro-Stufe mit erweiterten Analysen
-und Automatisierung.
+Erfolgsbeteiligung an. Optional gibt es eine professionelle Nutzungsebene mit
+vertieften Analysen und Automatisierung.
 
 ## Loslegen
 
